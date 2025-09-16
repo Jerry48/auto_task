@@ -10,7 +10,7 @@ async function getTbs() {
   const tbsUrl = 'http://tieba.baidu.com/dc/common/tbs';
 
   try {
-    const response = await axios.get(tbsUrl, { headers });
+    const response = await axios.get(tbsUrl, { headers: {} });
     const data = response.data;
 
     console.log(data.tbs);
